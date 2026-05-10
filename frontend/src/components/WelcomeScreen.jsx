@@ -7,6 +7,7 @@ export default function WelcomeScreen({ onStart }) {
 
   return (
     <div className="welcome-screen">
+      <img src="./avlokai-logo.jpeg" alt="Avlokai" className="brand-logo" />
       <p className="welcome-eyebrow">Avlokai · Automation Discovery</p>
 
       <h1 className="welcome-headline">

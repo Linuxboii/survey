@@ -1,6 +1,7 @@
 export default function CompletionScreen() {
   return (
     <div className="completion-screen">
+      <img src="./avlokai-logo.jpeg" alt="Avlokai" className="completion-logo" />
       <div className="completion-ring">
         <span className="completion-check">✓</span>
       </div>
